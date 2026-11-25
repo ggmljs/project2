@@ -1,0 +1,41 @@
+{
+  "owner": "张艺(member4)",
+  "for": "李逸俊 比例对照(8000/2000)",
+  "dataset": "fashion",
+  "train": 8000,
+  "validation": 2000,
+  "parameters": {
+    "feature": "pixels",
+    "kernel": "linear",
+    "C": 1
+  },
+  "scaling": "uint8/255 -> float32",
+  "validation_row": {
+    "model": "F0_pixels_linear",
+    "kind": "fixed",
+    "feature": "pixels",
+    "kernel": "linear",
+    "C": 1,
+    "gamma": "-",
+    "standardize": false,
+    "pca": "-",
+    "dimensions": 784,
+    "accuracy": 0.8225,
+    "macro_f1": 0.8229785616869968,
+    "fit_seconds": 1.7713775000011083
+  },
+  "hog_settings": {
+    "orientations": 9,
+    "pixels_per_cell": [
+      4,
+      4
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "block_norm": "L2-Hys"
+  },
+  "hog_dimensions": 1296,
+  "indices_file": "indices.npz"
+}

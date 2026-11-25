@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "owner": "张艺(member4)",
+  "dataset": "fashion",
+  "selection_rule": "max validation macro_f1, ties: first listed",
+  "selected_name": "hog_std_pca0.95_rbf_C1_gnumeric",
+  "selected_parameters": {
+    "feature": "hog",
+    "kernel": "rbf",
+    "C": 1,
+    "gamma": 0.0008120182901620865,
+    "standardize": true,
+    "pca": 0.95
+  },
+  "pipeline_settings": {
+    "dataset": "fashion",
+    "hog": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        4,
+        4
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys"
+    }
+  },
+  "numeric_gamma": {
+    "pixels_raw": 0.010142888873815536,
+    "hog_raw": 0.04003962219980726,
+    "note": "对外只保留这两条原始尺度数值；链内各组按新尺度重算，具体值见 migration_validation.csv 的 gamma 列"
+  },
+  "validation_row": {
+    "model": "hog_std_pca0.95_rbf_C1_gnumeric",
+    "kind": "search",
+    "feature": "hog",
+    "kernel": "rbf",
+    "C": 1,
+    "gamma": 0.0008120182901620865,
+    "standardize": true,
+    "pca": 0.95,
+    "dimensions": 388,
+    "accuracy": 0.8915,
+    "macro_f1": 0.8909089092766405,
+    "fit_seconds": 5.820003400000132,
+    "gamma_note": "numeric: 1/(dims*variance of features entering SVC), train only"
+  },
+  "data_fingerprint": "6a35aeb803380a0fe87bc57997f39f06357d5db380d17ac2458c0f5a899bcefa",
+  "test_status": "未评价测试集；refit 与最终测试由葛丰硕完成"
+}

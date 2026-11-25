@@ -1,0 +1,108 @@
+{
+  "owner": "张艺(member4)",
+  "for": "葛丰硕(Task 3 自主策略与最终测试)",
+  "data": {
+    "dev": 10000,
+    "train": 8000,
+    "validation": 2000,
+    "test": 2000,
+    "indices_file": "indices.npz",
+    "seed": 42
+  },
+  "scaling": "uint8/255 -> float32",
+  "pixel_baseline": {
+    "feature": "pixels",
+    "kernel": "linear",
+    "C": 1
+  },
+  "hog_reference": {
+    "feature": "hog",
+    "kernel": "linear",
+    "C": 1,
+    "hog": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        4,
+        4
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys"
+    },
+    "dimensions": 1296
+  },
+  "routine_candidate": {
+    "name": "hog_std_pca0.95_rbf_C1_gnumeric",
+    "parameters": {
+      "feature": "hog",
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.0008120182901620865,
+      "standardize": true,
+      "pca": 0.95
+    },
+    "validation": {
+      "model": "hog_std_pca0.95_rbf_C1_gnumeric",
+      "kind": "search",
+      "feature": "hog",
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.0008120182901620865,
+      "standardize": true,
+      "pca": 0.95,
+      "dimensions": 388,
+      "accuracy": 0.8915,
+      "macro_f1": 0.8909089092766405,
+      "fit_seconds": 5.820003400000132,
+      "gamma_note": "numeric: 1/(dims*variance of features entering SVC), train only"
+    }
+  },
+  "gamma_rule": "1/(dims * variance of the features entering the SVC), fitted on the training subset only",
+  "validation_metrics": {
+    "F0_pixels_linear": {
+      "model": "F0_pixels_linear",
+      "kind": "fixed",
+      "feature": "pixels",
+      "kernel": "linear",
+      "C": 1,
+      "gamma": "-",
+      "standardize": false,
+      "pca": "-",
+      "dimensions": 784,
+      "accuracy": 0.8225,
+      "macro_f1": 0.8229785616869968,
+      "fit_seconds": 1.7713775000011083
+    },
+    "F1_hog_linear": {
+      "model": "F1_hog_linear",
+      "kind": "fixed",
+      "feature": "hog",
+      "kernel": "linear",
+      "C": 1,
+      "gamma": "-",
+      "standardize": false,
+      "pca": "-",
+      "dimensions": 1296,
+      "accuracy": 0.8515,
+      "macro_f1": 0.8506847035991882,
+      "fit_seconds": 6.215993500001787
+    },
+    "hog_std_pca0.95_rbf_C1_gnumeric": {
+      "model": "hog_std_pca0.95_rbf_C1_gnumeric",
+      "kind": "search",
+      "feature": "hog",
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.0008120182901620865,
+      "standardize": true,
+      "pca": 0.95,
+      "dimensions": 388,
+      "accuracy": 0.8915,
+      "macro_f1": 0.8909089092766405,
+      "fit_seconds": 5.820003400000132,
+      "gamma_note": "numeric: 1/(dims*variance of features entering SVC), train only"
+    }
+  }
+}

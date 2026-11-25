@@ -1,0 +1,5 @@
+﻿model,kind,feature,kernel,C,gamma,standardize,pca,dimensions,accuracy,macro_f1,fit_seconds
+M1_pixels_rbf,migration,pixels,rbf,1,0.010142888873815536,False,-,784,0.852,0.8508774938030296,1.7025978000019677
+M2_pixels_std_rbf,migration,pixels,rbf,1,0.00127551076002419,True,-,784,0.8555,0.8547545533747339,2.161154199999146
+M3_pixels_std_pca95_rbf,migration,pixels,rbf,1,0.001342638279311359,True,0.95,241,0.8585,0.8578874867390933,1.291237599998567
+M4_hog_std_pca95_rbf,migration,hog,rbf,1,0.0008120182901620865,True,0.95,388,0.8915,0.8909089092766405,5.720690899997862

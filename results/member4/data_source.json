@@ -1,0 +1,43 @@
+{
+  "dataset": "Fashion-MNIST",
+  "official": "https://github.com/zalandoresearch/fashion-mnist",
+  "local_files": [
+    "train-images-idx3-ubyte.gz",
+    "train-labels-idx1-ubyte.gz",
+    "t10k-images-idx3-ubyte.gz",
+    "t10k-labels-idx1-ubyte.gz"
+  ],
+  "shape": {
+    "train": [
+      60000,
+      28,
+      28
+    ],
+    "test": [
+      10000,
+      28,
+      28
+    ]
+  },
+  "classes": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "seed": 42,
+  "subset": {
+    "dev": 10000,
+    "train": 8000,
+    "validation": 2000,
+    "test": 2000
+  },
+  "scaling": "uint8 / 255 -> float32, 固定在同一 Pipeline 的第一步",
+  "fingerprint": "6a35aeb803380a0fe87bc57997f39f06357d5db380d17ac2458c0f5a899bcefa"
+}

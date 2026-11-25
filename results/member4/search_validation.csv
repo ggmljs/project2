@@ -1,0 +1,28 @@
+﻿model,kind,feature,kernel,C,gamma,standardize,pca,dimensions,accuracy,macro_f1,fit_seconds,gamma_note
+pixels_linear_C0.1,search,pixels,linear,0.1,-,False,-,784,0.843,0.8427099189787797,1.2330392000003485,-
+pixels_linear_C1,search,pixels,linear,1.0,-,False,-,784,0.8225,0.8229785616869968,1.5154684000008274,-
+pixels_linear_C10,search,pixels,linear,10.0,-,False,-,784,0.8105,0.8109325589872123,2.518086100000801,-
+hog_linear_C0.1,search,hog,linear,0.1,-,False,-,1296,0.8775,0.8767979239620466,5.511531300002389,-
+hog_linear_C1,search,hog,linear,1.0,-,False,-,1296,0.8515,0.8506847035991882,6.7554611999985354,-
+hog_linear_C10,search,hog,linear,10.0,-,False,-,1296,0.8365,0.8348507456634886,5.723313300000882,-
+pixels_std_pca0.9_rbf_C0.1_gnumeric,search,pixels,rbf,0.1,0.001416620914824307,True,0.9,130,0.7935,0.7911494620723039,1.387318300003244,"numeric: 1/(dims*variance of features entering SVC), train only"
+pixels_std_pca0.9_rbf_C0.1_gscale,search,pixels,rbf,0.1,scale,True,0.9,130,0.7935,0.7911494620723039,1.4919403000021703,scale
+pixels_std_pca0.95_rbf_C0.1_gnumeric,search,pixels,rbf,0.1,0.001342638279311359,True,0.95,241,0.7965,0.7942326479566406,1.9291857999996864,"numeric: 1/(dims*variance of features entering SVC), train only"
+pixels_std_pca0.95_rbf_C0.1_gscale,search,pixels,rbf,0.1,scale,True,0.95,241,0.7965,0.7942326479566406,1.8980087000018102,scale
+pixels_std_pca0.99_rbf_C0.1_gnumeric,search,pixels,rbf,0.1,0.0012883358867838979,True,0.99,505,0.7915,0.7888327414369743,3.04743850000159,"numeric: 1/(dims*variance of features entering SVC), train only"
+pixels_std_pca0.99_rbf_C0.1_gscale,search,pixels,rbf,0.1,scale,True,0.99,505,0.7915,0.7888327414369743,3.1604004000000714,scale
+pixels_std_pca0.9_rbf_C1_gnumeric,search,pixels,rbf,1.0,0.001416620914824307,True,0.9,130,0.8575,0.8570366248250995,1.043570899997576,"numeric: 1/(dims*variance of features entering SVC), train only"
+pixels_std_pca0.9_rbf_C1_gscale,search,pixels,rbf,1.0,scale,True,0.9,130,0.8575,0.8570366248250995,1.1631084000000556,scale
+pixels_std_pca0.95_rbf_C1_gnumeric,search,pixels,rbf,1.0,0.001342638279311359,True,0.95,241,0.8585,0.8578874867390933,1.4353698000013537,"numeric: 1/(dims*variance of features entering SVC), train only"
+pixels_std_pca0.95_rbf_C1_gscale,search,pixels,rbf,1.0,scale,True,0.95,241,0.8585,0.8578874867390933,1.4896127000029082,scale
+pixels_std_pca0.99_rbf_C1_gnumeric,search,pixels,rbf,1.0,0.0012883358867838979,True,0.99,505,0.8545,0.8536003683495667,2.085225700000592,"numeric: 1/(dims*variance of features entering SVC), train only"
+pixels_std_pca0.99_rbf_C1_gscale,search,pixels,rbf,1.0,scale,True,0.99,505,0.8545,0.8536003683495667,2.124189000001934,scale
+pixels_std_pca0.9_rbf_C10_gnumeric,search,pixels,rbf,10.0,0.001416620914824307,True,0.9,130,0.872,0.8721434164100105,1.189027199998236,"numeric: 1/(dims*variance of features entering SVC), train only"
+pixels_std_pca0.9_rbf_C10_gscale,search,pixels,rbf,10.0,scale,True,0.9,130,0.872,0.8721434164100105,0.9954112000013993,scale
+pixels_std_pca0.95_rbf_C10_gnumeric,search,pixels,rbf,10.0,0.001342638279311359,True,0.95,241,0.867,0.8671804461219107,1.3290748999970674,"numeric: 1/(dims*variance of features entering SVC), train only"
+pixels_std_pca0.95_rbf_C10_gscale,search,pixels,rbf,10.0,scale,True,0.95,241,0.867,0.8671804461219107,1.3430800000023737,scale
+pixels_std_pca0.99_rbf_C10_gnumeric,search,pixels,rbf,10.0,0.0012883358867838979,True,0.99,505,0.862,0.8618525873700692,2.0750846000009915,"numeric: 1/(dims*variance of features entering SVC), train only"
+pixels_std_pca0.99_rbf_C10_gscale,search,pixels,rbf,10.0,scale,True,0.99,505,0.862,0.8618525873700692,2.047447300003114,scale
+hog_std_pca0.95_rbf_C0.1_gnumeric,search,hog,rbf,0.1,0.0008120182901620865,True,0.95,388,0.8365,0.8358187026863684,6.658649199998763,"numeric: 1/(dims*variance of features entering SVC), train only"
+hog_std_pca0.95_rbf_C1_gnumeric,search,hog,rbf,1.0,0.0008120182901620865,True,0.95,388,0.8915,0.8909089092766405,5.820003400000132,"numeric: 1/(dims*variance of features entering SVC), train only"
+hog_std_pca0.95_rbf_C10_gnumeric,search,hog,rbf,10.0,0.0008120182901620865,True,0.95,388,0.8895,0.8898900553114608,6.087783599999966,"numeric: 1/(dims*variance of features entering SVC), train only"

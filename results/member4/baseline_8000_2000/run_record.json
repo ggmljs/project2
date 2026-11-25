@@ -1,0 +1,45 @@
+{
+  "owner": "张艺(member4)",
+  "for": "李逸俊 比例对照 / 全组基线复用",
+  "dataset": "Fashion-MNIST（本地官方 IDX.gz）",
+  "split": {
+    "train": 8000,
+    "validation": 2000,
+    "test_subset": 2000,
+    "dev": 10000
+  },
+  "split_rule": "种子 42：官方训练集分层抽 10000（每类 1000）→ 8:2 分层得 8000/2000；官方测试集分层抽 2000（每类 200）",
+  "parameters": {
+    "feature": "pixels",
+    "kernel": "linear",
+    "C": 1,
+    "standardize": false,
+    "pca": null,
+    "gamma": "不适用（线性核）"
+  },
+  "preprocessing": "uint8 / 255 -> float32，reshape 为 784 维；未做标准化、未做 PCA",
+  "dimensions": 784,
+  "metrics": {
+    "accuracy": 0.8225,
+    "macro_f1": 0.8229785616869968
+  },
+  "timing": {
+    "fit_seconds": 1.634909999997035,
+    "definition": "wall time，含像素展开与 SVM 拟合，不含读文件与预测"
+  },
+  "counts": {
+    "train": 8000,
+    "validation": 2000
+  },
+  "errors": 355,
+  "indices_file": "indices.npz",
+  "indices_keys": [
+    "train",
+    "val",
+    "test",
+    "dev"
+  ],
+  "data_fingerprint": "4fd1055067acc9b5b74a59379463a2df817c437060ff97eb82e16f0e04fcb66d",
+  "seed": 42,
+  "note": "本记录只用于验证集对照；2000 张测试子集未在此评价，最终测试由葛丰硕执行。"
+}

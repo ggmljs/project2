@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 数据：Fashion-MNIST 官方 IDX.gz 不进仓库
+datasets/fashion/
+*.idx.gz
+
+# 模型与中间产物
+*.joblib
+*.pkl
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.log
+*.tmp

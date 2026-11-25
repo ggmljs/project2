@@ -1,0 +1,17 @@
+{
+  "time": "2026-11-25T14:58:08.451933",
+  "python": "3.10.19 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 16:41:31) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "stage": "baseline",
+  "seed": 42,
+  "libraries": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scikit-image": "0.25.2",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3"
+  },
+  "timing": "wall time: feature processing + fitting; excludes I/O and prediction"
+}

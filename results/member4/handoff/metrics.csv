@@ -1,0 +1,2 @@
+﻿model,kernel,C,dimensions,accuracy,macro_f1,fit_seconds,train,validation
+pixels_linear_C1,linear,1,784,0.8225,0.8229785616869968,1.634909999997035,8000,2000

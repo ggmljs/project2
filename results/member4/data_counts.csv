@@ -1,0 +1,31 @@
+﻿split,class,label,count
+train,0,T-shirt/top,800
+train,1,Trouser,800
+train,2,Pullover,800
+train,3,Dress,800
+train,4,Coat,800
+train,5,Sandal,800
+train,6,Shirt,800
+train,7,Sneaker,800
+train,8,Bag,800
+train,9,Ankle boot,800
+validation,0,T-shirt/top,200
+validation,1,Trouser,200
+validation,2,Pullover,200
+validation,3,Dress,200
+validation,4,Coat,200
+validation,5,Sandal,200
+validation,6,Shirt,200
+validation,7,Sneaker,200
+validation,8,Bag,200
+validation,9,Ankle boot,200
+test,0,T-shirt/top,200
+test,1,Trouser,200
+test,2,Pullover,200
+test,3,Dress,200
+test,4,Coat,200
+test,5,Sandal,200
+test,6,Shirt,200
+test,7,Sneaker,200
+test,8,Bag,200
+test,9,Ankle boot,200

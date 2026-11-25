@@ -1,0 +1,5 @@
+﻿model,kind,feature,kernel,C,gamma,standardize,pca,dimensions,accuracy,macro_f1,fit_seconds
+X1_pixels_std_rbf_gamma_carried,gamma_scale_check,pixels,rbf,1,0.010142888873815536,True,-,784,0.717,0.733716560210399,9.380886299997655
+X2_pixels_std_pca95_rbf_gamma_carried,gamma_scale_check,pixels,rbf,1,0.010142888873815536,True,0.95,241,0.7655,0.7739583538797135,4.863244100000884
+X3_hog_std_pca95_rbf_gamma_carried,gamma_scale_check,hog,rbf,1,0.04003962219980726,True,0.95,388,0.1475,0.10509318497841418,10.688866000000417
+X4_hog_std_pca95_rbf_pixel_gamma_all_the_way,gamma_scale_check,hog,rbf,1,0.010142888873815536,True,0.95,388,0.4,0.4469204098570514,10.918593300000794
