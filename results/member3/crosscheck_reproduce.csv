@@ -1,0 +1,3 @@
+﻿C,accuracy,accuracy_match,errors,errors_match,gamma,kernel,macro_f1,model,reproduced_accuracy
+1.0,0.9861111111111112,True,5,True,,linear,0.9861014542488004,D0,0.9861111111111112
+10.0,0.9972222222222222,True,1,True,0.0004301190879393953,rbf,0.9972602739726029,REF,0.9972222222222222

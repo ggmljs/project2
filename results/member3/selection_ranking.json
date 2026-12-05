@@ -1,0 +1,142 @@
+{
+  "rule": [
+    "验证集 Macro-F1 最高",
+    "并列时错分数更少",
+    "再并列时特征维数更小",
+    "最后比较特征+训练耗时"
+  ],
+  "locked_before_test": true,
+  "test_used_in_selection": false,
+  "top10": [
+    {
+      "kind": "fixed_condition",
+      "strategy": "S0_raw",
+      "model": "REF",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.0004301190879393953,
+      "dimensions": 64,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "errors": 1,
+      "total_seconds": 0.015283500000000227
+    },
+    {
+      "kind": "strategy_tuning",
+      "strategy": "F_raw",
+      "model": "RBF_C100.0",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.0004301190879393953,
+      "dimensions": 64,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "errors": 1,
+      "total_seconds": 0.015432000000000556
+    },
+    {
+      "kind": "strategy_tuning",
+      "strategy": "F_raw",
+      "model": "RBF_C10.0",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.0004301190879393953,
+      "dimensions": 64,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "errors": 1,
+      "total_seconds": 0.01564910000000097
+    },
+    {
+      "kind": "strategy_tuning",
+      "strategy": "F_blocks",
+      "model": "RBF_C100.0",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.00036982200185500146,
+      "dimensions": 80,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "errors": 1,
+      "total_seconds": 0.017588699999999236
+    },
+    {
+      "kind": "strategy_tuning",
+      "strategy": "F_blocks",
+      "model": "RBF_C10.0",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.00036982200185500146,
+      "dimensions": 80,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "errors": 1,
+      "total_seconds": 0.01785480000000028
+    },
+    {
+      "kind": "fixed_condition",
+      "strategy": "F1_blocks",
+      "model": "REF",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.00036982200185500146,
+      "dimensions": 80,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "errors": 1,
+      "total_seconds": 0.019254199999999777
+    },
+    {
+      "kind": "strategy_tuning",
+      "strategy": "F_full",
+      "model": "RBF_C10.0",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.000343044549757147,
+      "dimensions": 96,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "errors": 1,
+      "total_seconds": 0.023189000000000348
+    },
+    {
+      "kind": "strategy_tuning",
+      "strategy": "F_full",
+      "model": "RBF_C100.0",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.000343044549757147,
+      "dimensions": 96,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "errors": 1,
+      "total_seconds": 0.026255700000000104
+    },
+    {
+      "kind": "fixed_condition",
+      "strategy": "F2_blocks_proj",
+      "model": "REF",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.000343044549757147,
+      "dimensions": 96,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "errors": 1,
+      "total_seconds": 0.030180500000000166
+    },
+    {
+      "kind": "strategy_tuning",
+      "strategy": "F_raw",
+      "model": "RBF_C1.0",
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": 0.0004301190879393953,
+      "dimensions": 64,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972173913043477,
+      "errors": 1,
+      "total_seconds": 0.01732520000000015
+    }
+  ]
+}

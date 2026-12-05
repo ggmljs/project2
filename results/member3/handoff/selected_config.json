@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "owner": "王子天",
+  "task": "Task 2 数字自主改进策略与最终评价",
+  "data": {
+    "source": "sklearn.datasets.load_digits",
+    "index_file": "datasets/digits_indices.npz",
+    "index_sha256": "fcef64321db5b669e51322848f03f8f6e47c873949c17f62c9b0591749826da1",
+    "sizes": {
+      "train": 1077,
+      "validation": 360,
+      "test": 360
+    },
+    "shape": [
+      8,
+      8
+    ]
+  },
+  "locked_by_rule": [
+    "验证集 Macro-F1 最高",
+    "并列比错分数",
+    "再并列比维数",
+    "最后比耗时"
+  ],
+  "test_used_in_selection": false,
+  "selected": {
+    "strategy_key": "S0_raw",
+    "strategy_name": "S0 原始像素（对照）",
+    "feature_constructor": "local_features(images, mode)",
+    "augment": false,
+    "kernel": "rbf",
+    "C": 10.0,
+    "gamma_rule": "scale（1/(维数×训练特征方差)）",
+    "dimensions": 64,
+    "validation_accuracy": 0.9972222222222222,
+    "validation_macro_f1": 0.9972602739726029,
+    "validation_errors": 1
+  },
+  "baseline_for_final_test": {
+    "strategy_key": "S0_raw",
+    "kernel": "linear",
+    "C": 1.0,
+    "dimensions": 64
+  },
+  "strategy_screen": [
+    {
+      "strategy": "S0_raw",
+      "name": "S0 原始像素（对照）",
+      "note": "不改变特征，作为固定条件下的基线",
+      "d0_accuracy": 0.9861111111111112,
+      "d0_errors": 5,
+      "ref_accuracy": 0.9972222222222222,
+      "ref_errors": 1
+    },
+    {
+      "strategy": "G1_com",
+      "name": "G1 灰度重心对齐",
+      "note": "整数移位把强度重心移到图像中心",
+      "d0_accuracy": 0.9666666666666667,
+      "d0_errors": 12,
+      "ref_accuracy": 0.9888888888888889,
+      "ref_errors": 4
+    },
+    {
+      "strategy": "G2_com_deskew",
+      "name": "G2 重心对齐 + 去倾斜(κ=1.0)",
+      "note": "二阶中心矩反剪切后再对齐重心",
+      "d0_accuracy": 0.9722222222222222,
+      "d0_errors": 10,
+      "ref_accuracy": 0.9916666666666667,
+      "ref_errors": 3
+    },
+    {
+      "strategy": "G3_com_deskew05",
+      "name": "G3 重心对齐 + 去倾斜(κ=0.5)",
+      "note": "半强度反剪切，避免过度校正",
+      "d0_accuracy": 0.9555555555555556,
+      "d0_errors": 16,
+      "ref_accuracy": 0.9888888888888889,
+      "ref_errors": 4
+    },
+    {
+      "strategy": "F1_blocks",
+      "name": "F1 像素 + 2×2 块均值（80 维）",
+      "note": "补充局部强度分布，不改动原始像素",
+      "d0_accuracy": 0.9888888888888889,
+      "d0_errors": 4,
+      "ref_accuracy": 0.9972222222222222,
+      "ref_errors": 1
+    },
+    {
+      "strategy": "F2_blocks_proj",
+      "name": "F2 像素 + 块均值 + 行列投影（96 维）",
+      "note": "在 F1 基础上加入按总强度归一的投影特征",
+      "d0_accuracy": 0.9888888888888889,
+      "d0_errors": 4,
+      "ref_accuracy": 0.9972222222222222,
+      "ref_errors": 1
+    },
+    {
+      "strategy": "A1_shift_aug5",
+      "name": "A1 训练期平移增强（5 个副本）",
+      "note": "训练集复制为上/下/左/右 ±1 平移共 5 个副本，验证/测试仍用原图",
+      "d0_accuracy": 0.9,
+      "d0_errors": 36,
+      "ref_accuracy": 0.9944444444444445,
+      "ref_errors": 2
+    }
+  ],
+  "environment": {
+    "python": "3.7.0 (default, Jun 28 2018, 08:04:48) [MSC v.1912 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "sklearn": "0.19.2"
+  },
+  "created_at": "2026-12-05T22:52:32",
+  "finalized_at": "2026-12-05T22:52:56",
+  "final_test": [
+    {
+      "model": "BASELINE",
+      "strategy": "S0_raw",
+      "kernel": "linear",
+      "C": 1.0,
+      "gamma": "",
+      "dimensions": 64,
+      "train_samples": 1437,
+      "test_accuracy": 0.9777777777777777,
+      "test_macro_f1": 0.9774762760854168,
+      "test_errors": 8,
+      "feature_seconds": 6.660000000002775e-05,
+      "fit_seconds": 0.0145613,
+      "refit_total_seconds": 0.014627900000000027
+    },
+    {
+      "model": "FINAL",
+      "strategy": "S0_raw",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.0004309843410782186,
+      "dimensions": 64,
+      "train_samples": 1437,
+      "test_accuracy": 0.9944444444444445,
+      "test_macro_f1": 0.9944025479060585,
+      "test_errors": 2,
+      "feature_seconds": 0.00010909999999997311,
+      "fit_seconds": 0.023845899999999975,
+      "refit_total_seconds": 0.02395499999999995
+    }
+  ],
+  "final_refit_samples": 1437
+}

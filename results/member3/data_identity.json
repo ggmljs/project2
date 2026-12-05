@@ -1,0 +1,44 @@
+{
+  "time": "2026-12-05T23:24:46",
+  "source": "sklearn.datasets.load_digits",
+  "total": 1797,
+  "shape": [
+    8,
+    8
+  ],
+  "index_file": "datasets/digits_indices.npz",
+  "index_sha256": "fcef64321db5b669e51322848f03f8f6e47c873949c17f62c9b0591749826da1",
+  "index_sha256_expected": "fcef64321db5b669e51322848f03f8f6e47c873949c17f62c9b0591749826da1",
+  "index_sha256_match": true,
+  "sizes": {
+    "train": 1077,
+    "validation": 360,
+    "test": 360
+  },
+  "class_counts": {
+    "train": [
+      106,
+      109,
+      107,
+      109,
+      109,
+      109,
+      109,
+      107,
+      104,
+      108
+    ],
+    "validation": [
+      36,
+      37,
+      35,
+      37,
+      36,
+      36,
+      36,
+      36,
+      35,
+      36
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-05T23:24:46",
+  "models": {
+    "D0": {
+      "errors": 5,
+      "accuracy": 0.9861111111111112,
+      "pairs": {
+        "5→7": 1,
+        "8→4": 1,
+        "9→1": 1,
+        "5→9": 1,
+        "6→4": 1
+      },
+      "samples": [
+        {
+          "validation_position": 42,
+          "dataset_index": 678,
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "validation_position": 113,
+          "dataset_index": 1581,
+          "true": 8,
+          "predicted": 4
+        },
+        {
+          "validation_position": 145,
+          "dataset_index": 683,
+          "true": 9,
+          "predicted": 1
+        },
+        {
+          "validation_position": 148,
+          "dataset_index": 521,
+          "true": 5,
+          "predicted": 9
+        },
+        {
+          "validation_position": 311,
+          "dataset_index": 792,
+          "true": 6,
+          "predicted": 4
+        }
+      ]
+    },
+    "REF": {
+      "errors": 1,
+      "accuracy": 0.9972222222222222,
+      "pairs": {
+        "3→9": 1
+      },
+      "samples": [
+        {
+          "validation_position": 54,
+          "dataset_index": 1632,
+          "true": 3,
+          "predicted": 9
+        }
+      ]
+    }
+  },
+  "focus": {
+    "dataset_index": 1632,
+    "true": 3,
+    "predicted": 9,
+    "note": "参照模型在 360 张验证集上唯一的错分样本，用于判断策略能否修复"
+  }
+}

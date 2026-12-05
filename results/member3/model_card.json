@@ -1,0 +1,12 @@
+{
+  "model_file": "results/member3/final_model.pkl",
+  "warning": "pickle 与 scikit-learn 版本相关；跨环境请按 selected_config.json 重建",
+  "feature_pipeline": "experiments/member3_digits_strategy.py 中的 STRATEGY_BY_KEY[S0_raw]['features']",
+  "kernel": "rbf",
+  "C": 10.0,
+  "gamma": 0.0004309843410782186,
+  "dimensions": 64,
+  "train_samples": 1437,
+  "sklearn_version": "0.19.2",
+  "python": "3.7.0 (default, Jun 28 2018, 08:04:48) [MSC v.1912 64 bit (AMD64)]"
+}
