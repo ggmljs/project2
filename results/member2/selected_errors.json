@@ -1,0 +1,12 @@
+{
+  "model": "raw_rbf_C10_gamma_scale",
+  "error_count": 1,
+  "items": [
+    {
+      "validation_position": 54,
+      "dataset_index": 1632,
+      "true": 3,
+      "predicted": 9
+    }
+  ]
+}

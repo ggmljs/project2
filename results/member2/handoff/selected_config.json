@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "owner": "孟令泉",
+  "task": "Task 2 数字常规改进与参数选择",
+  "report_scope": "当前分工完成说明，不是小组最终报告",
+  "data": {
+    "source": "sklearn.datasets.load_digits",
+    "total": 1797,
+    "shape": [
+      8,
+      8
+    ],
+    "index_file": "datasets/digits_indices.npz",
+    "index_sha256": "fcef64321db5b669e51322848f03f8f6e47c873949c17f62c9b0591749826da1",
+    "data_fingerprint": "1e71938980d446695f4e17a591cb887f2f3c5457a2e4b606fbea91ab2ca38174",
+    "sizes": {
+      "train": 1077,
+      "validation": 360,
+      "test": 360
+    },
+    "fixed_numeric_gamma": 0.0004301190879393954,
+    "gamma_scope": "computed from 1077 training samples only"
+  },
+  "fixed_ablation": {
+    "models": {
+      "D0": {
+        "C": 1,
+        "kernel": "linear"
+      },
+      "D1": {
+        "C": 1,
+        "gamma": 0.0004301190879393954,
+        "kernel": "rbf"
+      },
+      "D2": {
+        "C": 1,
+        "gamma": 0.0004301190879393954,
+        "kernel": "rbf",
+        "standardize": true
+      },
+      "D3": {
+        "C": 1,
+        "gamma": 0.0004301190879393954,
+        "kernel": "rbf",
+        "pca": 0.95,
+        "standardize": true
+      }
+    },
+    "gamma_policy": "D1-D3 use the same numeric gamma computed in the raw pixel space"
+  },
+  "search": {
+    "candidate_count": 48,
+    "C_values": [
+      0.1,
+      1,
+      10
+    ],
+    "gamma_values": [
+      "scale",
+      0.01,
+      0.1
+    ],
+    "pca_variance_values": [
+      null,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "selection_rule": "maximum validation Macro-F1; first candidate wins ties"
+  },
+  "selected": {
+    "name": "raw_rbf_C10_gamma_scale",
+    "parameters": {
+      "C": 10,
+      "gamma": "scale",
+      "kernel": "rbf"
+    },
+    "dimensions": 64,
+    "validation_accuracy": 0.9972222222222222,
+    "validation_macro_f1": 0.9972602739726029,
+    "feature_processing_and_fit_seconds": 0.011009400011971593,
+    "model_file": "validation_reference_model.model",
+    "model_scope": "fitted on train only; not the final refit model"
+  },
+  "test_evaluated": false
+}

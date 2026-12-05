@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-05T14:56:59.194554+08:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "timing": "perf_counter around Pipeline.fit; includes preprocessing and SVC training, excludes prediction and file I/O"
+}
