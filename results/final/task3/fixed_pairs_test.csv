@@ -1,0 +1,7 @@
+﻿model,class_a_id,class_b_id,class_a,class_b,a_to_b,b_to_a,both_directions,a_to_b_rate,b_to_a_rate
+baseline,0,6,T-shirt/top,Shirt,22,36,58,0.11,0.18
+baseline,2,6,Pullover,Shirt,16,26,42,0.08,0.13
+routine,0,6,T-shirt/top,Shirt,18,20,38,0.09,0.1
+routine,2,6,Pullover,Shirt,15,13,28,0.075,0.065
+selected,0,6,T-shirt/top,Shirt,15,19,34,0.075,0.095
+selected,2,6,Pullover,Shirt,14,12,26,0.07,0.06

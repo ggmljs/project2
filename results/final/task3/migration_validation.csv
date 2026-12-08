@@ -1,0 +1,4 @@
+﻿model,parameters,dimensions,accuracy,macro_f1,fit_seconds,group,n_train
+M1_pixels_rbf,"{""C"": 1, ""feature"": ""pixels"", ""gamma"": 0.010142895393073559, ""kernel"": ""rbf""}",784,0.852,0.8508774938030296,4.746379399992293,fixed_migration,8000
+M2_pixels_std,"{""C"": 1, ""feature"": ""pixels"", ""gamma"": 0.010142895393073559, ""kernel"": ""rbf"", ""standardize"": true}",784,0.717,0.733716560210399,25.092037599999458,fixed_migration,8000
+M3_pixels_pca95,"{""C"": 1, ""feature"": ""pixels"", ""gamma"": 0.010142895393073559, ""kernel"": ""rbf"", ""pca"": 0.95, ""standardize"": true}",241,0.7655,0.7739583538797135,8.750624499982223,fixed_migration,8000

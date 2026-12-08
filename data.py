@@ -98,6 +98,8 @@ def load_fashion_data(cfg):
     test = sample(yt, cfg.fashion_test_size // 10)
     train, val = train_test_split(dev, test_size=cfg.fashion_val_ratio,
                                  stratify=y[dev], random_state=cfg.seed)
+    # All exported predictions and indices use the same order, including handoff files.
+    train, val = np.sort(train), np.sort(val)
     save_indices(cfg.output / "indices.npz", train=train, val=val, test=test)
     signature = fingerprint(X[dev], y[dev], Xt[test], yt[test], train, val, test)
     save_json(cfg.output / "data_source.json", {

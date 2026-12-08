@@ -1,0 +1,5 @@
+﻿model,parameters,dimensions,accuracy,macro_f1,fit_seconds,group,n_train
+strategy_reference,"{""C"": 1, ""feature"": ""hog"", ""gamma"": 0.0008120185986180465, ""kernel"": ""rbf"", ""pca"": 0.95, ""standardize"": true}",388,0.8915,0.8909089092766405,9.46653229999356,strategy,8000
+strategy_hog_shape,"{""C"": 1, ""feature"": ""hog_shape"", ""gamma"": 0.0008120185986180465, ""kernel"": ""rbf"", ""pca"": 0.95, ""standardize"": true}",399,0.8895,0.8887738042969093,11.181841999990866,strategy,8000
+strategy_hog_multiscale,"{""C"": 1, ""feature"": ""hog_multiscale"", ""gamma"": 0.0008120185986180465, ""kernel"": ""rbf"", ""pca"": 0.95, ""standardize"": true}",448,0.8935,0.893106710105353,12.660056099994108,strategy,8000
+strategy_hog_multiscale_shape,"{""C"": 1, ""feature"": ""hog_multiscale_shape"", ""gamma"": 0.0008120185986180465, ""kernel"": ""rbf"", ""pca"": 0.95, ""standardize"": true}",458,0.897,0.8966512470766682,15.618914399994537,strategy,8000

@@ -1,5 +1,7 @@
 """最终测试：只加载最终模型与 predict，禁止在这里拟合模型或搜索参数。"""
 import joblib
+import numpy as np
+import pandas as pd
 from utils import read_json, save_json, save_table, json_digest, file_digest, metric_row
 from visualize import write_evaluation, plot_confusion_pairs
 
@@ -25,6 +27,7 @@ def evaluate_test(cfg, data):
         paths.append(path)
     X, y = data.test
     rows = []
+    pair_evaluations = []
     for record, path in zip(manifest["models"], paths):
         # 仅加载本项目自己训练的模型；测试阶段绝不调用 fit。
         model = joblib.load(path)
@@ -33,8 +36,28 @@ def evaluate_test(cfg, data):
         rows.append(metric_row(y, prediction, name, record["fit_seconds"],
                                record["parameters"], record["dimensions"]))
         write_evaluation(cfg.output, name + "_test", prediction, X, y, data.names, cfg.error_count)
-        if cfg.task == 3 and name == "selected":
-            plot_confusion_pairs(cfg.output, prediction, X, y, data.names)
+        index_path = cfg.output / "indices.npz"
+        if index_path.exists():
+            ids = np.load(index_path, allow_pickle=False)["test"]
+            path = cfg.output / (name + "_test") / "predictions.csv"
+            if path.exists():
+                table = pd.read_csv(path)
+                table.insert(1, "dataset_index", ids)
+                table.insert(2, "source", "official_test" if cfg.dataset == "fashion" else "sklearn_digits")
+                table.to_csv(path, index=False, encoding="utf-8-sig")
+        if cfg.task == 3:
+            pair_file = cfg.output / "fixed_confusion_pairs.json"
+            if pair_file.exists():
+                # The target pairs were fixed on validation; NEVER reselect them on test.
+                from experiments.complete_workflow import pair_rows
+                fixed = read_json(pair_file)
+                if fixed["data_fingerprint"] != data.signature:
+                    raise ValueError("易混类别的验证数据身份不一致")
+                pair_evaluations += pair_rows(y, prediction, fixed["pairs"], data.names, name)
+            elif name == "selected":
+                plot_confusion_pairs(cfg.output, prediction, X, y, data.names)
+    if pair_evaluations:
+        save_table(cfg.output / "fixed_pairs_test.csv", pair_evaluations)
     save_table(cfg.output / "test_results.csv", rows)
     save_json(cfg.output / "test_manifest.json", {
         "task": cfg.task, "data_fingerprint": data.signature, "n_test": len(y),

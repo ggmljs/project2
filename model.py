@@ -5,6 +5,15 @@ from sklearn.decomposition import PCA
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler, FunctionTransformer
 from sklearn.svm import SVC
+from sklearn.pipeline import Pipeline
+from features import DigitFeatures, FashionFeatures, augment_digits
+
+
+class AugmentedPipeline(Pipeline):
+    """Augment training samples only; predict uses the ordinary Pipeline."""
+    def fit(self, X, y=None, **params):
+        expanded, labels = augment_digits(X, y)
+        return super().fit(expanded, labels, **params)
 
 
 def normalize(X):
@@ -30,12 +39,21 @@ def build_pipeline(parameters, settings):
             steps.append(FunctionTransformer(pixels))
         elif feature == "hog":
             steps.append(FunctionTransformer(hog_features, kw_args=settings["hog"]))
+        elif feature in ("hog_shape", "hog_multiscale", "hog_multiscale_shape"):
+            steps.append(FashionFeatures(kind=feature, **settings["hog"]))
         else:
             raise ValueError(f"未知特征：{feature}")
+    elif parameters.get("digit_feature", "raw") != "raw":
+        steps.append(DigitFeatures(parameters["digit_feature"]))
     if parameters.get("standardize", False):
         steps.append(StandardScaler())
     if parameters.get("pca") is not None:
         steps.append(PCA(n_components=parameters["pca"], svd_solver="full"))
     steps.append(SVC(kernel=parameters["kernel"], C=parameters["C"],
                      gamma=parameters.get("gamma", "scale")))
-    return make_pipeline(*steps)
+    pipeline = make_pipeline(*steps)
+    if parameters.get("augment", False):
+        if settings["dataset"] != "digits":
+            raise ValueError("当前增强仅适用于 digits")
+        return AugmentedPipeline(pipeline.steps)
+    return pipeline

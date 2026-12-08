@@ -1,0 +1,9 @@
+﻿model,class_a_id,class_b_id,class_a,class_b,a_to_b,b_to_a,both_directions,a_to_b_rate,b_to_a_rate
+strategy_reference,0,6,T-shirt/top,Shirt,17,24,41,0.085,0.12
+strategy_reference,2,6,Pullover,Shirt,16,15,31,0.08,0.075
+strategy_hog_shape,0,6,T-shirt/top,Shirt,18,24,42,0.09,0.12
+strategy_hog_shape,2,6,Pullover,Shirt,16,18,34,0.08,0.09
+strategy_hog_multiscale,0,6,T-shirt/top,Shirt,21,22,43,0.105,0.11
+strategy_hog_multiscale,2,6,Pullover,Shirt,15,18,33,0.075,0.09
+strategy_hog_multiscale_shape,0,6,T-shirt/top,Shirt,22,22,44,0.11,0.11
+strategy_hog_multiscale_shape,2,6,Pullover,Shirt,14,16,30,0.07,0.08

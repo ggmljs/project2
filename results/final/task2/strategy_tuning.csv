@@ -1,0 +1,7 @@
+﻿model,parameters,dimensions,accuracy,macro_f1,fit_seconds,group,n_train
+tuned_blocks_C1,"{""C"": 1, ""digit_feature"": ""blocks"", ""gamma"": ""scale"", ""kernel"": ""rbf""}",80,0.9944444444444445,0.9945106949860874,0.03261309998924844,strategy_search,1077
+tuned_blocks_C10,"{""C"": 10, ""digit_feature"": ""blocks"", ""gamma"": ""scale"", ""kernel"": ""rbf""}",80,0.9972222222222222,0.9972602739726029,0.04200099999434315,strategy_search,1077
+tuned_blocks_C100,"{""C"": 100, ""digit_feature"": ""blocks"", ""gamma"": ""scale"", ""kernel"": ""rbf""}",80,0.9972222222222222,0.9972602739726029,0.040291300014359877,strategy_search,1077
+tuned_profiles_C1,"{""C"": 1, ""digit_feature"": ""profiles"", ""gamma"": ""scale"", ""kernel"": ""rbf""}",96,0.9944444444444445,0.9945106949860874,0.037057200010167435,strategy_search,1077
+tuned_profiles_C10,"{""C"": 10, ""digit_feature"": ""profiles"", ""gamma"": ""scale"", ""kernel"": ""rbf""}",96,0.9972222222222222,0.9972602739726029,0.03292230001534335,strategy_search,1077
+tuned_profiles_C100,"{""C"": 100, ""digit_feature"": ""profiles"", ""gamma"": ""scale"", ""kernel"": ""rbf""}",96,0.9972222222222222,0.9972602739726029,0.04054660000838339,strategy_search,1077

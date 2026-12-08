@@ -1,0 +1,7 @@
+{
+  "task": 2,
+  "data_fingerprint": "00b3aab1cf082d494d0ba96cf41f6b9c0c3ab9beece2f9f15bbf38319ac960fa",
+  "n_test": 360,
+  "refit_manifest_digest": "c87931f32718399006ed605b1c749917cc9fcee1db25f8f65dd6e43cdb136044",
+  "note": "fit_seconds comes from refit; no fitting during test"
+}

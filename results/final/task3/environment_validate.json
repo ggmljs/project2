@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-07T23:23:48.114707",
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "stage": "validate",
+  "seed": 42,
+  "cpu_count": 16,
+  "blas_threads": 2,
+  "libraries": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scikit-image": "0.26.0",
+    "matplotlib": "3.11.0",
+    "joblib": "1.5.3"
+  },
+  "timing": "wall time: feature processing + fitting; excludes I/O and prediction"
+}

@@ -29,3 +29,6 @@ Thumbs.db
 
 # matplotlib 字体缓存（成员三脚本在仓库内生成）
 results/member3/.mplconfig/
+tmp/
+logs/
+*.zip

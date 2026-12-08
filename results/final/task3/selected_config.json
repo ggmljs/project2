@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "task": 3,
+  "dataset": "fashion",
+  "data_fingerprint": "a2df9b83baa99b0578f63a6a3807f639005f27b73add5ced4759190dd81de9b9",
+  "pipeline_settings": {
+    "dataset": "fashion",
+    "hog": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        4,
+        4
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys"
+    }
+  },
+  "models": {
+    "baseline": {
+      "kernel": "linear",
+      "C": 1,
+      "feature": "pixels"
+    },
+    "routine": {
+      "feature": "hog",
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.0008120185986180465,
+      "standardize": true,
+      "pca": 0.95
+    },
+    "selected": {
+      "feature": "hog_multiscale_shape",
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.0008120185986180465,
+      "standardize": true,
+      "pca": 0.95
+    }
+  },
+  "selection_rule": "max validation macro_f1, ties: first candidate",
+  "validation_result": {
+    "model": "strategy_hog_multiscale_shape",
+    "parameters": "{\"C\": 1, \"feature\": \"hog_multiscale_shape\", \"gamma\": 0.0008120185986180465, \"kernel\": \"rbf\", \"pca\": 0.95, \"standardize\": true}",
+    "dimensions": 458,
+    "accuracy": 0.897,
+    "macro_f1": 0.8966512470766682,
+    "fit_seconds": 15.618914399994537,
+    "group": "strategy",
+    "n_train": 8000
+  },
+  "selected_name": "strategy_hog_multiscale_shape",
+  "routine_name": "hog_std_pca0.95_C1",
+  "strategy_numeric_gamma": 0.0008120185986180465,
+  "all_candidates_sha256": "8a6f1afcabc23a686bb6f6c7a7fd1f5e90a009c98de2a4ccc65eff291862756f",
+  "test_used_in_selection": false,
+  "provenance": "New integrated run; pre-existing upstream test results were already public. No test metric is used in this selection function."
+}
