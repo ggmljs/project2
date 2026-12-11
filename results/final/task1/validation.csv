@@ -1,0 +1,2 @@
+﻿model,parameters,dimensions,accuracy,macro_f1,fit_seconds,group,n_train
+baseline,"{""C"": 1, ""kernel"": ""linear""}",64,0.9861111111111112,0.9861014542488006,0.023806000011973083,baseline,1077

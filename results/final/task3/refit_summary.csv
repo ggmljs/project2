@@ -1,0 +1,4 @@
+﻿model,file,sha256,parameters,dimensions,fit_seconds
+baseline,models/baseline.joblib,db33c7064cd05ea9354e250114fe2f5beaec09bd3ef0414be2d99131bcc5ea03,"{'kernel': 'linear', 'C': 1, 'feature': 'pixels'}",784,6.090359699999681
+routine,models/routine.joblib,503a4ed7226da49ee5d70fdc3081ac8caba42fef0206cbc0e6d4b71748c444ec,"{'feature': 'hog', 'kernel': 'rbf', 'C': 1, 'gamma': 0.0008120185986180465, 'standardize': True, 'pca': 0.95}",390,12.82770610001171
+selected,models/selected.joblib,82df08547f9e9d915bf853c4ddedea17b8549800ea413bd2c9cd8772f9902648,"{'feature': 'hog_multiscale_shape', 'kernel': 'rbf', 'C': 1, 'gamma': 0.0008120185986180465, 'standardize': True, 'pca': 0.95}",461,20.27810739999404

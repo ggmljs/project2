@@ -1,0 +1,46 @@
+{
+  "task": 3,
+  "dataset": "fashion",
+  "output": "C:\\Users\\葛丰硕\\Desktop\\rgzn\\lab2\\project2\\results\\final\\ratios\\fashion_val0.2",
+  "data_dir": "C:\\Users\\葛丰硕\\Desktop\\rgzn\\lab2\\project2\\datasets\\fashion",
+  "indices_dir": "C:\\Users\\葛丰硕\\Desktop\\rgzn\\lab2\\project2\\results\\final\\ratios\\fashion_val0.2",
+  "npz": null,
+  "seed": 42,
+  "extended": false,
+  "download": false,
+  "digits_test_ratio": 0.2,
+  "digits_val_ratio_in_dev": 0.2,
+  "fashion_dev_size": 10000,
+  "fashion_test_size": 2000,
+  "fashion_val_ratio": 0.2,
+  "error_count": 8,
+  "selection_metric": "macro_f1",
+  "c_values": [
+    0.1,
+    1,
+    10
+  ],
+  "gamma_values": [
+    "scale",
+    0.01,
+    0.1
+  ],
+  "pca_values": [
+    null,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "hog": {
+    "orientations": 9,
+    "pixels_per_cell": [
+      4,
+      4
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "block_norm": "L2-Hys"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "model": {
+    "kernel": "linear",
+    "C": 1
+  },
+  "data_fingerprint": "00b3aab1cf082d494d0ba96cf41f6b9c0c3ab9beece2f9f15bbf38319ac960fa"
+}

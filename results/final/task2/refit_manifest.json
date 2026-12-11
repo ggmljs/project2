@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "task": 2,
+  "dataset": "digits",
+  "data_fingerprint": "00b3aab1cf082d494d0ba96cf41f6b9c0c3ab9beece2f9f15bbf38319ac960fa",
+  "selection_digest": "d03309912d694bc17bb457d2bab8c168a211f1827e4b7e1a18aa1ea581f51339",
+  "selected_config": {
+    "schema_version": 1,
+    "task": 2,
+    "dataset": "digits",
+    "data_fingerprint": "00b3aab1cf082d494d0ba96cf41f6b9c0c3ab9beece2f9f15bbf38319ac960fa",
+    "pipeline_settings": {
+      "dataset": "digits",
+      "hog": {
+        "orientations": 9,
+        "pixels_per_cell": [
+          4,
+          4
+        ],
+        "cells_per_block": [
+          2,
+          2
+        ],
+        "block_norm": "L2-Hys"
+      }
+    },
+    "models": {
+      "baseline": {
+        "kernel": "linear",
+        "C": 1
+      },
+      "routine": {
+        "kernel": "rbf",
+        "C": 10,
+        "gamma": 0.0004301190879393954
+      },
+      "selected": {
+        "kernel": "rbf",
+        "C": 10,
+        "gamma": "scale"
+      }
+    },
+    "selection_rule": "max validation macro_f1, ties: first candidate",
+    "validation_result": {
+      "model": "raw_rbf_C10_gscale",
+      "parameters": "{\"C\": 10, \"gamma\": \"scale\", \"kernel\": \"rbf\"}",
+      "dimensions": 64,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.9972602739726029,
+      "fit_seconds": 0.030368900013854727,
+      "group": "search",
+      "n_train": 1077
+    },
+    "selected_name": "raw_rbf_C10_gscale",
+    "routine_name": "raw_rbf_C10_gscale",
+    "strategy_numeric_gamma": 0.0004301190879393954,
+    "all_candidates_sha256": "45b0d9946e5c195c80bfd58558c6f4ad395fe2448afd7e9bc3586f031f3a5819",
+    "test_used_in_selection": false,
+    "provenance": "New integrated run; pre-existing upstream test results were already public. No test metric is used in this selection function."
+  },
+  "n_train": 1437,
+  "models": [
+    {
+      "model": "baseline",
+      "file": "models/baseline.joblib",
+      "sha256": "890f4230c762bcbf54dca3b0b793a9e13cb1e6894c4b9e1bf0206bdb989c0b74",
+      "parameters": {
+        "kernel": "linear",
+        "C": 1
+      },
+      "dimensions": 64,
+      "fit_seconds": 0.02275309999822639
+    },
+    {
+      "model": "routine",
+      "file": "models/routine.joblib",
+      "sha256": "645711f5645675dc83bc8bd7a3b8c198a2096acd5fe3a1beb1f97add58ef9dcc",
+      "parameters": {
+        "kernel": "rbf",
+        "C": 10,
+        "gamma": 0.0004301190879393954
+      },
+      "dimensions": 64,
+      "fit_seconds": 0.03178210000623949
+    },
+    {
+      "model": "selected",
+      "file": "models/selected.joblib",
+      "sha256": "aa251285dca2300c7bf13c0cd7be039c66669374ed3a3d00b96c114bbc708e7e",
+      "parameters": {
+        "kernel": "rbf",
+        "C": 10,
+        "gamma": "scale"
+      },
+      "dimensions": 64,
+      "fit_seconds": 0.029247999977087602
+    }
+  ]
+}

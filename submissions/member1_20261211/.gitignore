@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.env
+.env.*
+*.joblib
+*.gz
+*.zip
+datasets/fashion/
+results/**/models/
+results/member1/fashion_split_comparison_provisional/
+tmp/
+~$*.docx
+Thumbs.db
+.DS_Store

@@ -1,0 +1,21 @@
+SVM 图像分类 GitHub 上传包
+
+解压后，以包含 main.py 和 README.md 的这一层作为仓库根目录。
+提交解压后的文件和目录。请保留根目录的 .gitignore。
+
+代码在根目录、tasks、experiments 和 checks。
+依赖见 requirements.txt，个人实验命令见 experiments/member1_README.md。
+datasets 下的两个 NPZ 分别是数字主实验划分和张艺提供的服装共享划分。
+results/member1 下的两个正式结果目录包含验证表、最终测试表、图和划分。
+最终测试表带有 _final.csv 后缀，包含六组固定测试集的结果。
+report 中的 Word 文件是验证结果更新稿，六组测试成绩以最终测试表为准。
+
+复现测试时，请在单独的工程副本中运行下列命令。前两条实验命令会重新生成
+验证记录及本地模型，训练耗时随机器和运行状态变化。原测试所用的模型保存在
+李逸俊的本地工程中。Fashion-MNIST 需准备四个官方 IDX.gz 文件并指定目录。
+
+python -m pip install -r requirements.txt
+python experiments/member1_baseline_split.py
+python experiments/member1_fashion_split.py --data-dir "Fashion IDX.gz 目录" --fashion-indices datasets/member4_handoff/indices.npz --output results/member1/fashion_split_comparison_official
+python experiments/member1_final_test.py --fashion-data-dir "Fashion IDX.gz 目录"
+python -m unittest discover -s checks -v

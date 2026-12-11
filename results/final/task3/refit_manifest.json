@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "task": 3,
+  "dataset": "fashion",
+  "data_fingerprint": "a2df9b83baa99b0578f63a6a3807f639005f27b73add5ced4759190dd81de9b9",
+  "selection_digest": "52766741f13f5f327f1b72ba3dd8fb4973d5e244dd08d50a70113a0aaa5e2ad4",
+  "selected_config": {
+    "schema_version": 1,
+    "task": 3,
+    "dataset": "fashion",
+    "data_fingerprint": "a2df9b83baa99b0578f63a6a3807f639005f27b73add5ced4759190dd81de9b9",
+    "pipeline_settings": {
+      "dataset": "fashion",
+      "hog": {
+        "orientations": 9,
+        "pixels_per_cell": [
+          4,
+          4
+        ],
+        "cells_per_block": [
+          2,
+          2
+        ],
+        "block_norm": "L2-Hys"
+      }
+    },
+    "models": {
+      "baseline": {
+        "kernel": "linear",
+        "C": 1,
+        "feature": "pixels"
+      },
+      "routine": {
+        "feature": "hog",
+        "kernel": "rbf",
+        "C": 1,
+        "gamma": 0.0008120185986180465,
+        "standardize": true,
+        "pca": 0.95
+      },
+      "selected": {
+        "feature": "hog_multiscale_shape",
+        "kernel": "rbf",
+        "C": 1,
+        "gamma": 0.0008120185986180465,
+        "standardize": true,
+        "pca": 0.95
+      }
+    },
+    "selection_rule": "max validation macro_f1, ties: first candidate",
+    "validation_result": {
+      "model": "strategy_hog_multiscale_shape",
+      "parameters": "{\"C\": 1, \"feature\": \"hog_multiscale_shape\", \"gamma\": 0.0008120185986180465, \"kernel\": \"rbf\", \"pca\": 0.95, \"standardize\": true}",
+      "dimensions": 458,
+      "accuracy": 0.897,
+      "macro_f1": 0.8966512470766682,
+      "fit_seconds": 15.618914399994537,
+      "group": "strategy",
+      "n_train": 8000
+    },
+    "selected_name": "strategy_hog_multiscale_shape",
+    "routine_name": "hog_std_pca0.95_C1",
+    "strategy_numeric_gamma": 0.0008120185986180465,
+    "all_candidates_sha256": "8a6f1afcabc23a686bb6f6c7a7fd1f5e90a009c98de2a4ccc65eff291862756f",
+    "test_used_in_selection": false,
+    "provenance": "New integrated run; pre-existing upstream test results were already public. No test metric is used in this selection function."
+  },
+  "n_train": 10000,
+  "models": [
+    {
+      "model": "baseline",
+      "file": "models/baseline.joblib",
+      "sha256": "db33c7064cd05ea9354e250114fe2f5beaec09bd3ef0414be2d99131bcc5ea03",
+      "parameters": {
+        "kernel": "linear",
+        "C": 1,
+        "feature": "pixels"
+      },
+      "dimensions": 784,
+      "fit_seconds": 6.090359699999681
+    },
+    {
+      "model": "routine",
+      "file": "models/routine.joblib",
+      "sha256": "503a4ed7226da49ee5d70fdc3081ac8caba42fef0206cbc0e6d4b71748c444ec",
+      "parameters": {
+        "feature": "hog",
+        "kernel": "rbf",
+        "C": 1,
+        "gamma": 0.0008120185986180465,
+        "standardize": true,
+        "pca": 0.95
+      },
+      "dimensions": 390,
+      "fit_seconds": 12.82770610001171
+    },
+    {
+      "model": "selected",
+      "file": "models/selected.joblib",
+      "sha256": "82df08547f9e9d915bf853c4ddedea17b8549800ea413bd2c9cd8772f9902648",
+      "parameters": {
+        "feature": "hog_multiscale_shape",
+        "kernel": "rbf",
+        "C": 1,
+        "gamma": 0.0008120185986180465,
+        "standardize": true,
+        "pca": 0.95
+      },
+      "dimensions": 461,
+      "fit_seconds": 20.27810739999404
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿model,parameters,dimensions,accuracy,macro_f1,fit_seconds
+baseline,"{""C"": 1, ""feature"": ""pixels"", ""kernel"": ""linear""}",784,0.828,0.8263401127509216,6.090359699999681
+routine,"{""C"": 1, ""feature"": ""hog"", ""gamma"": 0.0008120185986180465, ""kernel"": ""rbf"", ""pca"": 0.95, ""standardize"": true}",390,0.89,0.8897024807214484,12.82770610001171
+selected,"{""C"": 1, ""feature"": ""hog_multiscale_shape"", ""gamma"": 0.0008120185986180465, ""kernel"": ""rbf"", ""pca"": 0.95, ""standardize"": true}",461,0.8995,0.8993816799797086,20.27810739999404

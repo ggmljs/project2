@@ -1,0 +1,376 @@
+{
+  "received": "2026-12-11",
+  "member": "李逸俊",
+  "content_files": 57,
+  "source_execution": false,
+  "formal_results_overwritten": false,
+  "missing_model_files": [
+    "results/member1/digits_split_comparison/models/A_5_3_2_linear_C1.joblib",
+    "results/member1/digits_split_comparison/models/B_6_2_2_linear_C1.joblib",
+    "results/member1/digits_split_comparison/models/C_7_1_2_linear_C1.joblib",
+    "results/member1/fashion_split_comparison_official/models/A_6000_4000_pixels_linear_C1.joblib",
+    "results/member1/fashion_split_comparison_official/models/B_7000_3000_pixels_linear_C1.joblib",
+    "results/member1/fashion_split_comparison_official/models/C_8000_2000_pixels_linear_C1.joblib"
+  ],
+  "archive_contains_models": false,
+  "word_report_scope": "Validation draft; final-test CSVs are present but not incorporated into the submitted Word report.",
+  "baseline_prediction_identity_verified": true,
+  "comparisons": [
+    {
+      "dataset": "digits",
+      "split": "A_5_3_2",
+      "n_train": 898,
+      "n_validation": 539,
+      "n_test": 360,
+      "train_set_equal": true,
+      "train_order_equal": true,
+      "validation_set_equal": true,
+      "validation_order_equal": true,
+      "test_order_equal": true,
+      "training_overlap": 898,
+      "submitted_validation_accuracy": 0.9721706864564007,
+      "integrated_validation_accuracy": 0.9721706864564007,
+      "submitted_test_accuracy": 0.9722222222222222,
+      "integrated_test_accuracy": 0.9722222222222222,
+      "submitted_macro_f1": 0.9716782463824718,
+      "integrated_macro_f1": 0.9716782463824718,
+      "submitted_fit_seconds": 0.008420999976806343,
+      "integrated_fit_seconds": 0.011254399985773489
+    },
+    {
+      "dataset": "digits",
+      "split": "B_6_2_2",
+      "n_train": 1077,
+      "n_validation": 360,
+      "n_test": 360,
+      "train_set_equal": true,
+      "train_order_equal": true,
+      "validation_set_equal": true,
+      "validation_order_equal": true,
+      "test_order_equal": true,
+      "training_overlap": 1077,
+      "submitted_validation_accuracy": 0.9861111111111112,
+      "integrated_validation_accuracy": 0.9861111111111112,
+      "submitted_test_accuracy": 0.9722222222222222,
+      "integrated_test_accuracy": 0.9722222222222222,
+      "submitted_macro_f1": 0.9718654966786853,
+      "integrated_macro_f1": 0.9718654966786853,
+      "submitted_fit_seconds": 0.009869899949990213,
+      "integrated_fit_seconds": 0.012645699986023828
+    },
+    {
+      "dataset": "digits",
+      "split": "C_7_1_2",
+      "n_train": 1257,
+      "n_validation": 180,
+      "n_test": 360,
+      "train_set_equal": true,
+      "train_order_equal": true,
+      "validation_set_equal": true,
+      "validation_order_equal": true,
+      "test_order_equal": true,
+      "training_overlap": 1257,
+      "submitted_validation_accuracy": 0.9833333333333333,
+      "integrated_validation_accuracy": 0.9833333333333333,
+      "submitted_test_accuracy": 0.9722222222222222,
+      "integrated_test_accuracy": 0.9722222222222222,
+      "submitted_macro_f1": 0.971663221870841,
+      "integrated_macro_f1": 0.971663221870841,
+      "submitted_fit_seconds": 0.012886799988336861,
+      "integrated_fit_seconds": 0.018734299985226244
+    },
+    {
+      "dataset": "fashion",
+      "split": "A_6000_4000",
+      "n_train": 6000,
+      "n_validation": 4000,
+      "n_test": 2000,
+      "train_set_equal": false,
+      "train_order_equal": false,
+      "validation_set_equal": false,
+      "validation_order_equal": false,
+      "test_order_equal": true,
+      "training_overlap": 3633,
+      "submitted_validation_accuracy": 0.824,
+      "integrated_validation_accuracy": 0.82575,
+      "submitted_test_accuracy": 0.819,
+      "integrated_test_accuracy": 0.8195,
+      "submitted_macro_f1": 0.8179746326039169,
+      "integrated_macro_f1": 0.818810478620488,
+      "submitted_fit_seconds": 1.4554309998638928,
+      "integrated_fit_seconds": 2.139527499995893
+    },
+    {
+      "dataset": "fashion",
+      "split": "B_7000_3000",
+      "n_train": 7000,
+      "n_validation": 3000,
+      "n_test": 2000,
+      "train_set_equal": false,
+      "train_order_equal": false,
+      "validation_set_equal": false,
+      "validation_order_equal": false,
+      "test_order_equal": true,
+      "training_overlap": 4918,
+      "submitted_validation_accuracy": 0.825,
+      "integrated_validation_accuracy": 0.8283333333333334,
+      "submitted_test_accuracy": 0.8285,
+      "integrated_test_accuracy": 0.821,
+      "submitted_macro_f1": 0.8270843142377627,
+      "integrated_macro_f1": 0.8206934703216996,
+      "submitted_fit_seconds": 1.9419171998742968,
+      "integrated_fit_seconds": 2.850320500001544
+    },
+    {
+      "dataset": "fashion",
+      "split": "C_8000_2000",
+      "n_train": 8000,
+      "n_validation": 2000,
+      "n_test": 2000,
+      "train_set_equal": true,
+      "train_order_equal": true,
+      "validation_set_equal": true,
+      "validation_order_equal": true,
+      "test_order_equal": true,
+      "training_overlap": 8000,
+      "submitted_validation_accuracy": 0.8225,
+      "integrated_validation_accuracy": 0.8225,
+      "submitted_test_accuracy": 0.83,
+      "integrated_test_accuracy": 0.83,
+      "submitted_macro_f1": 0.8289338220991059,
+      "integrated_macro_f1": 0.8289338220991059,
+      "submitted_fit_seconds": 2.6225630999542773,
+      "integrated_fit_seconds": 3.8289256999851204
+    }
+  ],
+  "submitted_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "e33717ec8f58ab61dde371002b377ce81611df92879f1aa58c1492a47fc68bfa"
+    },
+    {
+      "path": "checks/test_member1_baseline_split.py",
+      "sha256": "9118229b5339f6e26ae5141e1b365b2a768f65e59c39a97d029d61fa61461c85"
+    },
+    {
+      "path": "checks/test_member1_fashion_split.py",
+      "sha256": "4bd63a89873fca95fc7b88d8049d7dfed94f7518619a44e91d94abe4ecb8132a"
+    },
+    {
+      "path": "checks/test_workflow.py",
+      "sha256": "a559988076af314598102b37324b9efb276660876a7485ab3658b165dd66c702"
+    },
+    {
+      "path": "config.py",
+      "sha256": "6732fe580f2d4d0f62ebb25c7c09173475c67f33059ce600c881099f5c2fba44"
+    },
+    {
+      "path": "data.py",
+      "sha256": "c5a2d2054ad67ebeb849afc21d37226a2a09e7fbaea9c53f6bb84eb29be15ae3"
+    },
+    {
+      "path": "datasets/digits_indices.npz",
+      "sha256": "fcef64321db5b669e51322848f03f8f6e47c873949c17f62c9b0591749826da1"
+    },
+    {
+      "path": "datasets/member4_handoff/indices.npz",
+      "sha256": "cc556ec19154099275adc3124f7ed68188457221f41d9dc509cb6882502ec3a6"
+    },
+    {
+      "path": "experiments/member1_baseline_split.py",
+      "sha256": "0b64dd18fb28a613dcac6149dbce4c3fbbdf2dc0aab3c4613fdb608ebf6e3515"
+    },
+    {
+      "path": "experiments/member1_fashion_split.py",
+      "sha256": "fa86b7e4e8dd18acf09b9688a7040d81d697f475217491c7431a382bd6772aa5"
+    },
+    {
+      "path": "experiments/member1_final_test.py",
+      "sha256": "7dd611621c645d8518f414c641b85740f462500356991bdc27f8cf51ea7e560f"
+    },
+    {
+      "path": "experiments/member1_README.md",
+      "sha256": "9d1d092c33ea4ac9e85371abbc67406b3cf45294b5ba545665ab13340d3f2a7a"
+    },
+    {
+      "path": "main.py",
+      "sha256": "5503e92fe3d4eaf5e83e35a0d416500a5c57f7778f0f402687101cb19707c140"
+    },
+    {
+      "path": "model.py",
+      "sha256": "30b832bf98b4b90e9c1857953d282887adf589867ada5aa9e7eb23733986fa36"
+    },
+    {
+      "path": "README.md",
+      "sha256": "6ea76d38ab43cc94828631d0c714349dd913d4bfe1124a1fb818a1f1dff9a117"
+    },
+    {
+      "path": "report/李逸俊_Task1与比例对照_验证结果更新稿.docx",
+      "sha256": "f8acce176cda3698fb720e52cccd1ad8344d8fcc20aefced419e4dc25b42c7e6"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "b95b46832ef4f3a25ac3438dc343987e48fbcd796924d355a7266bffbc644a4d"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/digits_split_class_counts.csv",
+      "sha256": "9cb9d62e408cfb4c49940782a41ab796e6120048c67c3fb2ed5de8c85c67d76f"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/digits_split_comparison_final.csv",
+      "sha256": "ae0ecd3123c23a85864ffeb04bf9cc4206e8bee4f52af698004229008d333b48"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/digits_split_comparison_validation.csv",
+      "sha256": "611697e6e6a2dce1074a0404d469df5f64d5068ba6526a42fc644fd0e6470b39"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/environment.json",
+      "sha256": "24b9f53cf1b9f999b9a45c477f6f2fa4e8f7d48ee03479eb7065cd8e6e924285"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/experiment_conditions.json",
+      "sha256": "b96f511ac028f46f8880ed0f0a9caa99b93047a086863fadedec433bafffc045"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/indices/A_5_3_2.npz",
+      "sha256": "8a8dfe7dbf74c367d3753b52331a4712125d5095521f30d207a00224e6ada818"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/indices/B_6_2_2.npz",
+      "sha256": "fcef64321db5b669e51322848f03f8f6e47c873949c17f62c9b0591749826da1"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/indices/C_7_1_2.npz",
+      "sha256": "a8bb75262bbe276a460c73024864be66671fe5582a406c1942efc5af605c13b3"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/sample_size_vs_accuracy.png",
+      "sha256": "7cc311dc0b3951bd05320d85631a8be3b42a161fd0ed65a42b699afec13785b3"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/sample_size_vs_fit_time.png",
+      "sha256": "7108d0aae178b2569f7b8d247e588ea29d26b18a04d6e714dfc6f655d3a2f0c5"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/shared_digits_6_2_2_indices.npz",
+      "sha256": "fcef64321db5b669e51322848f03f8f6e47c873949c17f62c9b0591749826da1"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/task1_baseline_6_2_2/D0_validation/classification_report.txt",
+      "sha256": "3e138589293defe86a206e88babb3b03959a2794c37a9eed4adcf0932feda27d"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/task1_baseline_6_2_2/D0_validation/confusion_counts.csv",
+      "sha256": "85a157a48d8d654db9ecbabe721d444149bfe0aedd28b3b52f0870d9d823bb27"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/task1_baseline_6_2_2/D0_validation/confusion_matrix.png",
+      "sha256": "9a76ea194d15b5abb6fa0a6f1da10dfe6f3e8c800bb0f6d83adf20b99cd23c42"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/task1_baseline_6_2_2/D0_validation/errors.json",
+      "sha256": "80a7e388871584ef18bbcb9fcfc4c6aeffeeccc0731c44ad71b5f5564d5f41ea"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/task1_baseline_6_2_2/D0_validation/errors.png",
+      "sha256": "5ad55d779610738495962506864e91d234087ab3b259a68fbedd9923ab7e0894"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/task1_baseline_6_2_2/D0_validation/predictions.csv",
+      "sha256": "a966619a5620693db7164fccdb3df89b4283be231e22ff50a007b8f747714fef"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/task1_baseline_6_2_2/data_counts.csv",
+      "sha256": "ace272df71182f869ad6f484d76c1ef314a92eb63bcb2ec4609ceb51b98247ef"
+    },
+    {
+      "path": "results/member1/digits_split_comparison/task1_baseline_6_2_2/samples.png",
+      "sha256": "1c9054f0737a454f27a7c877b824049c07f0c31d4c32aeb3430895e2dc45e01a"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/environment.json",
+      "sha256": "f232604dd4bc8076d4e2842ab2b71dde2c34da40039b51d554d4e9b1e5caab01"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/experiment_conditions.json",
+      "sha256": "3e3a250d02d16c1462b88f053bda0388759b0592afa57883d2d84460aa3606e9"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/fashion_split_class_counts.csv",
+      "sha256": "5de6674c597aec321de78978c7734b6f88b6b4d65e5b6436ebad167234790cf0"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/fashion_split_comparison_final.csv",
+      "sha256": "a5a1b1cc51987b3fd9f2baa3c72a3cc3c99edc3d5525f284b57498a0d8462ca5"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/fashion_split_comparison_validation.csv",
+      "sha256": "b5ec9540be2da479ae82292929021615b3a1158b6bb56e7aaf87eb3ce909e1b2"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/indices/A_6000_4000.npz",
+      "sha256": "7e3f477758aff1d2285dd7e321792341b5c94651ef8fe1de15cb7f0d1980dded"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/indices/B_7000_3000.npz",
+      "sha256": "fe4eed352e10651d8cb139fc5303345ee4cabefff1470c79a917f6d00d3a8e0e"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/indices/C_8000_2000.npz",
+      "sha256": "823d7efe045d1acb4ee886c9e1c102bab6f0054badcf7b99455dfad9f67fe690"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/sample_size_vs_accuracy.png",
+      "sha256": "e8d83beca825692518dba61f095f90c787c16834d8b079dd66000a6e55beda55"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/sample_size_vs_fit_time.png",
+      "sha256": "a669b037359b1920912919a602e4c34454e554aeb34c45cf000485ab203fa94c"
+    },
+    {
+      "path": "results/member1/fashion_split_comparison_official/source_fashion_indices.npz",
+      "sha256": "a9d8792b736e4c5764937e0b2d08f78c01cb35fbd8a43f5ce5497d4e815aa625"
+    },
+    {
+      "path": "tasks/task1.py",
+      "sha256": "21d52bd0ce6c3439f3d355071d4c2e008b23d06ef83c328e7e2820fe1145a402"
+    },
+    {
+      "path": "tasks/task2.py",
+      "sha256": "c1a22d69192771c5b2ba58c201cd60a7bc49464a6d637fd45e7c00d40c52c36e"
+    },
+    {
+      "path": "tasks/task3.py",
+      "sha256": "65ab5dcee09d1aa9712e6581e4b2e774787fc18fc4d4ff7761cebadb706f8975"
+    },
+    {
+      "path": "tasks/__init__.py",
+      "sha256": "b5ce491c0eb033ed83705bc170f4b4f9da20888f9565482220d37087a1c49630"
+    },
+    {
+      "path": "test.py",
+      "sha256": "508649f2dcdd30f76a5cfa8a91d6ebf10737ccdd151c7888ae167cd73c05178e"
+    },
+    {
+      "path": "train.py",
+      "sha256": "fd203e48f44f9e37a9f445a35066bc80293826142d7cfd43dcd53c81ec0418f2"
+    },
+    {
+      "path": "utils.py",
+      "sha256": "50476409e567faf009d15b6733c061f2ab19b340abbe5a772d6b7cf925805a1c"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "sha256": "ded2d2638992294c79d7f648ddd4ed02711a7b510573a9a3ee4c612e9a734abd"
+    },
+    {
+      "path": "visualize.py",
+      "sha256": "19f8541fa89a6ff808aa9da6958bd855d71b4c4c03ea1ee32d2fd9c34f151b25"
+    },
+    {
+      "path": "上传与复现说明.txt",
+      "sha256": "7fa417320598e070be9ef863a2e123095b2f54e557d46cb8c52f3d50d956827a"
+    }
+  ]
+}

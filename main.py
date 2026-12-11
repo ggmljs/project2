@@ -4,6 +4,7 @@ from importlib import import_module
 from pathlib import Path
 from config import get_task_config
 from utils import record_environment
+from threadpoolctl import threadpool_limits
 
 
 def parse_args(argv=None):
@@ -39,7 +40,8 @@ def main(argv=None):
         raise FileNotFoundError(f"请先完成前一阶段，缺少：{cfg.output / required[args.stage]}")
     record_environment(cfg, args.stage)
     task = import_module(f"tasks.task{args.task}")
-    task.run(cfg, args.stage)
+    with threadpool_limits(limits=2):
+        task.run(cfg, args.stage)
     print(f"Task {args.task} / {args.stage} complete: {cfg.output}")
 
 

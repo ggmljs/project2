@@ -1,0 +1,13 @@
+﻿model,parameters,dimensions,accuracy,macro_f1,fit_seconds,group,n_train
+strategy_reference,"{""C"": 10, ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf""}",64,0.9972222222222222,0.9972602739726029,0.02487480000127107,strategy,1077
+strategy_center,"{""C"": 10, ""digit_feature"": ""center"", ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf""}",64,0.9888888888888889,0.9889518305826728,0.05441000001155771,strategy,1077
+linear_center,"{""C"": 1, ""digit_feature"": ""center"", ""kernel"": ""linear""}",64,0.9666666666666667,0.9667714375803925,0.055100199999287724,linear_strategy,1077
+strategy_deskew,"{""C"": 10, ""digit_feature"": ""deskew"", ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf""}",64,0.9916666666666667,0.991704182476901,0.12208309999550693,strategy,1077
+linear_deskew,"{""C"": 1, ""digit_feature"": ""deskew"", ""kernel"": ""linear""}",64,0.9722222222222222,0.9722957396249209,0.09333030000561848,linear_strategy,1077
+strategy_deskew_half,"{""C"": 10, ""digit_feature"": ""deskew_half"", ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf""}",64,0.9888888888888889,0.9889215737812489,0.10002890002215281,strategy,1077
+linear_deskew_half,"{""C"": 1, ""digit_feature"": ""deskew_half"", ""kernel"": ""linear""}",64,0.9555555555555556,0.9557330603935579,0.11491870001191273,linear_strategy,1077
+strategy_blocks,"{""C"": 10, ""digit_feature"": ""blocks"", ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf""}",80,0.9972222222222222,0.9972602739726029,0.033974099991610274,strategy,1077
+linear_blocks,"{""C"": 1, ""digit_feature"": ""blocks"", ""kernel"": ""linear""}",80,0.9888888888888889,0.9888835693001233,0.023252999992109835,linear_strategy,1077
+strategy_profiles,"{""C"": 10, ""digit_feature"": ""profiles"", ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf""}",96,0.9972222222222222,0.9972602739726029,0.038220299989916384,strategy,1077
+linear_profiles,"{""C"": 1, ""digit_feature"": ""profiles"", ""kernel"": ""linear""}",96,0.9888888888888889,0.9888835693001233,0.02089929999783635,linear_strategy,1077
+strategy_shift,"{""C"": 10, ""augment"": true, ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf""}",64,0.9944444444444445,0.9944819602546788,0.5766571999993175,strategy,5385

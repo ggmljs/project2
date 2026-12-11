@@ -1,0 +1,5 @@
+﻿model,parameters,dimensions,accuracy,macro_f1,fit_seconds,group,n_train
+baseline,"{""C"": 1, ""kernel"": ""linear""}",64,0.9861111111111112,0.9861014542488006,0.018107199983205646,baseline,1077
+D1_rbf,"{""C"": 1, ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf""}",64,0.9972222222222222,0.9972173913043478,0.023886000009952113,fixed_ablation,1077
+D2_standardized,"{""C"": 1, ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf"", ""standardize"": true}",64,0.9111111111111111,0.91135107216047,0.08831980000832118,fixed_ablation,1077
+D3_pca95,"{""C"": 1, ""gamma"": 0.0004301190879393954, ""kernel"": ""rbf"", ""pca"": 0.95, ""standardize"": true}",38,0.9138888888888889,0.913878936809315,0.1756005999923218,fixed_ablation,1077

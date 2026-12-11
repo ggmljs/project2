@@ -1,0 +1,14 @@
+{
+  "unit_tests": 9,
+  "failures": 0,
+  "audit_checks": [
+    "Task 1: validation sample identity and confusion matrices",
+    "Task 2: validation sample identity and confusion matrices",
+    "Task 2: immutable selection, model hashes, refit size, test metrics, fixed gamma",
+    "Task 3: validation sample identity and confusion matrices",
+    "Task 3: immutable selection, model hashes, refit size, test metrics, fixed gamma",
+    "Fashion: same two validation-selected target pairs across strategies",
+    "Both ratio experiments: identical development pools/test identities; subset models unchanged"
+  ],
+  "formal_test_data_used_for_model_selection": false
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "task": 2,
+  "dataset": "digits",
+  "data_fingerprint": "00b3aab1cf082d494d0ba96cf41f6b9c0c3ab9beece2f9f15bbf38319ac960fa",
+  "pipeline_settings": {
+    "dataset": "digits",
+    "hog": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        4,
+        4
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys"
+    }
+  },
+  "models": {
+    "baseline": {
+      "kernel": "linear",
+      "C": 1
+    },
+    "routine": {
+      "kernel": "rbf",
+      "C": 10,
+      "gamma": 0.0004301190879393954
+    },
+    "selected": {
+      "kernel": "rbf",
+      "C": 10,
+      "gamma": "scale"
+    }
+  },
+  "selection_rule": "max validation macro_f1, ties: first candidate",
+  "validation_result": {
+    "model": "raw_rbf_C10_gscale",
+    "parameters": "{\"C\": 10, \"gamma\": \"scale\", \"kernel\": \"rbf\"}",
+    "dimensions": 64,
+    "accuracy": 0.9972222222222222,
+    "macro_f1": 0.9972602739726029,
+    "fit_seconds": 0.030368900013854727,
+    "group": "search",
+    "n_train": 1077
+  },
+  "selected_name": "raw_rbf_C10_gscale",
+  "routine_name": "raw_rbf_C10_gscale",
+  "strategy_numeric_gamma": 0.0004301190879393954,
+  "all_candidates_sha256": "45b0d9946e5c195c80bfd58558c6f4ad395fe2448afd7e9bc3586f031f3a5819",
+  "test_used_in_selection": false,
+  "provenance": "New integrated run; pre-existing upstream test results were already public. No test metric is used in this selection function."
+}

@@ -49,6 +49,6 @@ def get_task_config(task, **overrides):
     if task not in (1, 2, 3):
         raise ValueError("task 必须是 1、2 或 3")
     values = dict(task=task, dataset="fashion" if task == 3 else "digits",
-                  output=ROOT / "results" / f"task{task}", error_count=ERROR_COUNTS[task])
+                  output=ROOT / "results/final" / f"task{task}", error_count=ERROR_COUNTS[task])
     values.update({k: v for k, v in overrides.items() if v is not None})
     return ExperimentConfig(**values)

@@ -1,0 +1,4 @@
+﻿model,file,sha256,parameters,dimensions,fit_seconds
+baseline,models/baseline.joblib,890f4230c762bcbf54dca3b0b793a9e13cb1e6894c4b9e1bf0206bdb989c0b74,"{'kernel': 'linear', 'C': 1}",64,0.02275309999822639
+routine,models/routine.joblib,645711f5645675dc83bc8bd7a3b8c198a2096acd5fe3a1beb1f97add58ef9dcc,"{'kernel': 'rbf', 'C': 10, 'gamma': 0.0004301190879393954}",64,0.03178210000623949
+selected,models/selected.joblib,aa251285dca2300c7bf13c0cd7be039c66669374ed3a3d00b96c114bbc708e7e,"{'kernel': 'rbf', 'C': 10, 'gamma': 'scale'}",64,0.029247999977087602

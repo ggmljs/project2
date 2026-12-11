@@ -1,0 +1,18 @@
+{
+  "file": "C:\\Users\\葛丰硕\\Desktop\\rgzn\\lab2\\project2\\datasets\\fashion",
+  "dataset": "Fashion-MNIST (verify local NPZ provenance)",
+  "official": "https://github.com/zalandoresearch/fashion-mnist",
+  "fingerprint": "66f57f13542cc27a1b76207d5d0b19e9253054072de5697c140b096339a2b4ae",
+  "names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ]
+}

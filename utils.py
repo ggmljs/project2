@@ -6,6 +6,7 @@ from importlib.metadata import version
 import json
 import platform
 import sys
+import os
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -63,6 +64,7 @@ def record_environment(cfg, stage):
         "time": datetime.now().isoformat(), "python": sys.version,
         "platform": platform.platform(), "processor": platform.processor(),
         "stage": stage, "seed": cfg.seed,
+        "cpu_count": os.cpu_count(), "blas_threads": 2,
         "libraries": {p: version(p) for p in ["numpy", "pandas", "scikit-learn",
                                              "scikit-image", "matplotlib", "joblib"]},
         "timing": "wall time: feature processing + fitting; excludes I/O and prediction"})
