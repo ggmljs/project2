@@ -1,0 +1,18 @@
+{
+  "stage": "validation_only",
+  "dataset": "sklearn.datasets.load_digits",
+  "n_total": 1797,
+  "seed": 42,
+  "model": {
+    "kernel": "linear",
+    "C": 1
+  },
+  "feature": "raw 8x8 pixels flattened to 64 dimensions",
+  "standardization": false,
+  "pca": false,
+  "fixed_test_samples": 360,
+  "test_evaluated": false,
+  "data_fingerprint": "1e71938980d446695f4e17a591cb887f2f3c5457a2e4b606fbea91ab2ca38174",
+  "shared_6_2_2_indices": "E:\\AI CLASS 2026-09\\project02\\svm_project(1)\\svm_project\\datasets\\digits_indices.npz",
+  "timing": "wall time for model.fit only; excludes prediction, I/O and plotting"
+}

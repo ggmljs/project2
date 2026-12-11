@@ -115,3 +115,11 @@ python verify_project.py
 `results/final/task*/models/*.joblib`为本项目自己训练的Pipeline，包含全部特征转换和预处理；只能加载可信模型。
 源码包不含大模型，完整提交包包含。按同一环境重新运行也会生成模型。
 GitHub修订分支不新增NPZ二进制文件；索引和预测NPZ保留在本地源码/完整包，运行代码可重建。GitHub中的CSV保留指标和逐样本身份记录。
+
+## 2026-12-11 成员原始交付补收
+
+李逸俊直接提供的57个原始文件已归档至 `submissions/member1_20261211/`，包含Task 1、两份比例对照及最终测试CSV、Word验证稿。
+核对说明见 [补收与核对](docs/member1_received_20261211.md)，逐组差异见 [结果对照表](docs/member1_result_comparison.csv)。
+数字三组与整合版一致；服装前两组实际训练/验证名单不同，不能混作同一划分。正式PDF及 `results/final/` 继续使用既有统一运行结果。
+原包未含6个比例模型，Word尚未写入最终测试数据；保留原件，并由核对说明记录实际交付状态。
+可使用 Node 执行 `node tools/audit_member1.mjs` 复核索引和结果表，不执行收到的代码、不重新训练。

@@ -1,0 +1,20 @@
+{
+  "stage": "validation_only",
+  "source_status": "official_shared_indices_from_zhang_yi",
+  "shared_indices_file": "E:\\AI CLASS 2026-09\\project02\\svm_project(1)\\svm_project\\datasets\\member4_handoff\\indices.npz",
+  "data_directory": "E:\\AI CLASS 2026-09\\project02\\fashion-mnist-master\\fashion-mnist-master\\data\\fashion",
+  "seed": 42,
+  "development_samples": 10000,
+  "fixed_test_samples": 2000,
+  "model": {
+    "feature": "pixels",
+    "kernel": "linear",
+    "C": 1,
+    "standardize": false,
+    "pca": null
+  },
+  "pixel_scaling": "uint8 divided by 255; no StandardScaler",
+  "test_evaluated": false,
+  "data_fingerprint": "0b604d8ab606b753a05f601dc93c458cf41fd0df898deba809243ed58cad2abc",
+  "timing": "wall time for pipeline feature processing + model.fit; excludes prediction, I/O and plotting"
+}
